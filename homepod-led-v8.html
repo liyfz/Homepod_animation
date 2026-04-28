@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HomePod LED Simulation · v8</title>
+<link rel="stylesheet" href="styles/homepod-led.css">
+</head>
+<body>
+
+<div class="stage" id="stage">
+  <canvas id="fieldLayer"></canvas>
+  <canvas id="ledLayer"></canvas>
+  <canvas id="coreLayer"></canvas>
+  <div class="highlight"></div>
+  <div class="vignette"></div>
+</div>
+
+<div class="label">HomePod · 19 RGB LEDs</div>
+
+<div class="controls">
+  <button id="interactBtn" class="active">Interact</button>
+  <button data-mode="siri">Siri Listening</button>
+  <button data-mode="thinking">Thinking</button>
+  <button data-mode="speaking">Speaking</button>
+  <button data-mode="setup">Pairing</button>
+  <button data-mode="white">White Playback</button>
+  <button data-mode="reset">Resetting</button>
+</div>
+
+<div class="toggle-row">
+  <label><input type="checkbox" id="showRaw"> Show raw LED array</label>
+  <label><input type="checkbox" id="showLabels"> Show LED labels</label>
+</div>
+
+<div class="info">
+  19 RGB LEDs arranged as 1+6+12, diffused into a continuous flowing glow<br>
+  <span class="info-highlight">Interact</span>: default = pairing, click = thinking, long press = Siri listening
+</div>
+
+<script src="scripts/namespace.js"></script>
+<script src="scripts/math-utils.js"></script>
+<script src="scripts/led-layout.js"></script>
+<script src="scripts/color-fields.js"></script>
+<script src="scripts/renderer.js"></script>
+<script src="scripts/controls.js"></script>
+<script src="scripts/app.js"></script>
+</body>
+</html>
